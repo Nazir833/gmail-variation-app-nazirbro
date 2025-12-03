@@ -1,0 +1,5 @@
+{
+  "name": "NazirBro Gmail Variation Generator",
+  "description": "Generate unique Gmail address variations based on dot insertion and letter casing.",
+  "requestFramePermissions": []
+}
